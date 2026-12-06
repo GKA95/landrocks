@@ -1,0 +1,3 @@
+# Client demonstration mode: search engine indexing is disabled until company verification.
+User-agent: *
+Disallow: /
